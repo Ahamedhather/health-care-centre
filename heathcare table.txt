@@ -1,0 +1,51 @@
+LoginID Primary	int(11)
+Username	varchar(50)
+Password	varchar(255)
+FirstName	varchar(100)
+LastName	varchar(100)
+
+
+
+DID Primary	int(11)
+Name	varchar(255)	
+Phone	varchar(255)
+Address	varchar(255)
+Qualification	varchar(255)
+Position	varchar(255)
+
+
+
+
+
+PatientID Primary int(11)
+Name	varchar(255)	
+Phone	varchar(20)
+Address	varchar(255)	
+DiseaseName	varchar(255)
+RoomNo	int(11)	
+RoomFloor
+
+
+CheckoutID Primary	int(11)
+PID	int(11)
+Name	varchar(255)
+Phone	varchar(20)	
+Address	varchar(255)                                         user name : admin password : admin1
+DiseaseName	varchar(255)
+RoomNo	int(11)	
+RoomFloor	int(11)	
+CheckoutBy	varchar(255)	
+BillCleared	varchar(5)		
+Checkout	varchar(5)	
+DateCheckout
+
+
+
+
+
+
+INSERT INTO doctorinfo (Name, Qualification, Address, Position, Phone)
+VALUES ('Dr. John Doe', 'MBBS, MD', '123 Health St, Cityville', 'Cardiologist', '1234567890');
+
+INSERT INTO patientinfo (Name, Phone, Address, DiseaseName, RoomNo, RoomFloor)
+VALUES ('Jane Smith', '0987654321', '456 Wellness Ave, Cityville', 'Pneumonia', 102, 1);
